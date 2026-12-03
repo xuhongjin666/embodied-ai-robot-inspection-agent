@@ -1,0 +1,34 @@
+# Secrets and local environments
+.env
+.venv/
+
+# Python caches and tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Runtime artifacts
+logs/
+outputs/
+data/
+backups/
+release/
+
+# Local experiments and large source CAD files
+.agents/
+tools_backup.py
+*.step
+*.stp
+*.pt
+*.pth
+*.onnx
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

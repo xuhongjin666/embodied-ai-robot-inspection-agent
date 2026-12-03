@@ -1,0 +1,11 @@
+Copyright (c) 2026 金洪旭
+All rights reserved.
+
+This repository is publicly viewable for project review. No permission is
+granted to copy, modify, distribute, sublicense, or commercially use the
+original project code without prior written permission from the copyright
+holder.
+
+Third-party assets remain subject to their own licenses. In particular, the
+Universal Robots UR5e assets under assets/robot/ur5e are distributed under the
+BSD-3-Clause license included in assets/robot/ur5e/LICENSE.
